@@ -23,6 +23,7 @@ Töötame ilma projektijuhita. Suhtlemiseks kasutame facebooki. Esialgse plaani 
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1.4p)
 * Autentimine(Facebook, Google Account) (4.2p)
 * Autentimine (ID-kaart) (8.4p)
+
 Jooksev:
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
@@ -39,8 +40,9 @@ Jooksev:
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (1.2p)
 * Automaatteavitus (1.2p)
 * Külaliste statistika kogumine (7.2p)
+
 Jooksev:
-*(X)HTML kehtivus (2p)
+* (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * Vastavus WCAG 2.0 standardile (2p)
@@ -61,8 +63,9 @@ Jooksev:
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 * Otsingumootoritele optimeerimine (3p)
 * SSL kasutamine (6p)
+
 Jooksev:
-*(X)HTML kehtivus (2p)
+* (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * Vastavus WCAG 2.0 standardile (2p)
@@ -74,7 +77,7 @@ Jooksev:
 
 ### 5. etapp
 Jooksev:
-*(X)HTML kehtivus (2p)
+* (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * Vastavus WCAG 2.0 standardile (2p)
@@ -86,6 +89,7 @@ Jooksev:
 * Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
 * Jõudlustestid (6p)
+
 Jooksev:
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
@@ -96,7 +100,7 @@ Jooksev:
 * Heade praktikate järgimine (3p)
 ### 7. etapp
 Jooksev:
-*(X)HTML kehtivus (2p)
+* (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * Vastavus WCAG 2.0 standardile (2p)
