@@ -9,12 +9,13 @@
 
 Töötame ilma projektijuhita. Suhtlemiseks kasutame facebooki. Esialgse plaani kohaselt saame nädalas korra kokku ja arendame koos. Ülesanded proovime jaotada ühtlaselt.
 # Ajakava
-### 1. etapp (9p)
+## 1. etapp (9p)
 Ülesanded:
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
 * Projektiplaan (5p)
-### 2. etapp
+
+## 2. etapp
 Ülesanded:
 * Rakenduse ülesseadmine testkeskkonda (5p)
 * Andmete salvestamine andmebaasi (1.4p)
@@ -33,7 +34,7 @@ Jooksev:
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-### 3. etapp
+## 3. etapp
 Ülesanded:
 * Interaktiivne ehk rakendusesisene abiinfo (1.2p)
 * AJAX viited (bookmarks) (1.2p)
@@ -49,7 +50,8 @@ Jooksev:
 * Veebilehitsejate tugi (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
-### 4. etapp
+
+## 4. etapp
 Ülesanded:
 * Faililaadimisevorm (1p)
 * XML-põhiste keelte kooskasutus (1p)
@@ -73,9 +75,12 @@ Jooksev:
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
------ Võtete tähtaeg  -----
+### ----- Võtete tähtaeg  -----
 
-### 5. etapp
+## 5. etapp
+Ülesanded:
+* Päringute arvu ja mahu piiramine (6p)
+
 Jooksev:
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
@@ -84,9 +89,9 @@ Jooksev:
 * Veebilehitsejate tugi (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
-### 6. etapp
+
+## 6. etapp
 Ülesanded:
-* Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 
@@ -98,7 +103,8 @@ Jooksev:
 * Veebilehitsejate tugi (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
-### 7. etapp
+
+## 7. etapp
 Jooksev:
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
