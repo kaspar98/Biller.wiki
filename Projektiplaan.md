@@ -13,7 +13,7 @@ Kokku 9+36.2+33.4+3919+25+13+5(funktsionaalsus) = 179.6
 ## 1. etapp (9p)
 Ülesanded:
 * Rakenduse koodirepositooriumi üles seadmine (1p)
-* Prototüüp (3p)
+* Prototüüp (3p) https://github.com/kaspar98/Biller/wiki/Protot%C3%BC%C3%BCp
 * Projektiplaan (5p)
 
 ## 2. etapp (36.2p)
