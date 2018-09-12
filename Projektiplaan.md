@@ -11,9 +11,9 @@ Töötame ilma projektijuhita. Suhtlemiseks kasutame facebooki. Esialgse plaani 
 # Ajakava
 ### 1. etapp (9p)
 Ülesanded:
-*Rakenduse koodirepositooriumi üles seadmine (1p)
-*Prototüüp (3p)
-*Projektiplaan (5p)
+* Rakenduse koodirepositooriumi üles seadmine (1p)
+* Prototüüp (3p)
+* Projektiplaan (5p)
 ### 2. etapp
 Ülesanded:
 * Rakenduse ülesseadmine testkeskkonda (5p)
@@ -24,7 +24,7 @@ Töötame ilma projektijuhita. Suhtlemiseks kasutame facebooki. Esialgse plaani 
 * Autentimine(Facebook, Google Account) (4.2p)
 * Autentimine (ID-kaart) (8.4p)
 Jooksev:
-*(X)HTML kehtivus (2p)
+* (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * Vastavus WCAG 2.0 standardile (2p)
@@ -87,7 +87,7 @@ Jooksev:
 * Automaattestid (6p)
 * Jõudlustestid (6p)
 Jooksev:
-*(X)HTML kehtivus (2p)
+* (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * Vastavus WCAG 2.0 standardile (2p)
