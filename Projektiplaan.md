@@ -6,5 +6,6 @@
 * Kaspar Valk - Front- ja back-end
 * Erik Martin Vetemaa - Front- ja back-end
 * Oliver Vainumäe - Front- ja back-end
+
 Töötame ilma projektijuhita. Suhtlemiseks kasutame facebooki. Esialgse plaani kohaselt saame nädalas korra kokku ja arendame koos. Ülesanded proovime jaotada ühtlaselt.
 # Ajakava
