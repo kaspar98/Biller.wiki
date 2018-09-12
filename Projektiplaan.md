@@ -9,3 +9,5 @@
 
 Töötame ilma projektijuhita. Suhtlemiseks kasutame facebooki. Esialgse plaani kohaselt saame nädalas korra kokku ja arendame koos. Ülesanded proovime jaotada ühtlaselt.
 # Ajakava
+### 1. etapp
+### 1. etapp
