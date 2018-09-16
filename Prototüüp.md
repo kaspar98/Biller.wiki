@@ -1,15 +1,15 @@
 # Pildid
 
-## Avaleht
+### Avaleht
 ![Avaleht](https://github.com/kaspar98/Biller/blob/master/github-testid/wikifailid/prot-avaleht.png?raw=true)
 
-## Sündmuse lisamine
+### Sündmuse lisamine
 ![Sündmuse lisamine](https://github.com/kaspar98/Biller/blob/master/github-testid/wikifailid/prot-s%C3%BCndmuse-lisamine.png?raw=true)
 
-## Bilanss
+### Bilanss
 ![Bilanss](https://github.com/kaspar98/Biller/blob/master/github-testid/wikifailid/prot-bilanss.png?raw=true)
 
-## Profiil
+### Profiil
 ![Profiil](https://github.com/kaspar98/Biller/blob/master/github-testid/wikifailid/prot-profiil.png?raw=true)
 
 ### Prototüübi fail
