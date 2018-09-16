@@ -1,5 +1,10 @@
 # Pildid
 
+## Kuvade vaheline navigatsioon
+![](https://github.com/kaspar98/Biller/blob/master/github-testid/wikifailid/flow-chart.png?raw=true)
+
+## Kuvad
+
 ### Avaleht
 ![Avaleht](https://github.com/kaspar98/Biller/blob/master/github-testid/wikifailid/prot-avaleht.png?raw=true)
 
