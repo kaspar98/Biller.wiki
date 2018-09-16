@@ -11,3 +11,6 @@
 
 ## Profiil
 ![Profiil](https://github.com/kaspar98/Biller/blob/master/github-testid/wikifailid/prot-profiil.png?raw=true)
+
+#Prototüübi fail
+Biller/github-testid/wikifailid/prot.ai
