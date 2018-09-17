@@ -10,6 +10,8 @@
 Töötame ilma projektijuhita. Suhtlemiseks kasutame facebooki. Esialgse plaani kohaselt saame nädalas korra kokku ja arendame koos. Ülesanded proovime jaotada ühtlaselt.
 # Ajakava
 Kokku 9 + 36.2 + 33.4 + 39 + 19 + 25 + 13 + 5(funktsionaalsus) = 179.6
+Punktide arvestus Google Sheets'is: https://docs.google.com/spreadsheets/d/1KLzaHZSLP-HphRX9f8dnuV1ThPzyhtfmEog71ELNhFA/edit?usp=sharing
+
 ## 1. etapp (9p)
 Ülesanded:
 * Rakenduse koodirepositooriumi üles seadmine (1p)
