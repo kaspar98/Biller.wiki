@@ -1,3 +1,5 @@
+Kokku 15
+
 Tehtud võtted:
 * 2.1. Rakenduse ülesseadmine testkeskkonda (5p) 
 * 3.1. Andmete salvestamine andmebaasi (1.4p)
