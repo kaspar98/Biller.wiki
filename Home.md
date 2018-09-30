@@ -1,3 +1,5 @@
 Welcome to the Biller wiki!
 
-[Etapid ja tehtud võtted](https://github.com/kaspar98/Biller/releases)
+[Etapid ja tehtud võtted (releases)](https://github.com/kaspar98/Biller/releases)
+
+[Etapp 2](https://github.com/kaspar98/Biller/wiki/Etapp-2)
