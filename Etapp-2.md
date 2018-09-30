@@ -1,0 +1,3 @@
+Tehtud võtted:
+
+Jooksvalt kontrollitavad:
