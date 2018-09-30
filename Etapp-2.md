@@ -1,4 +1,4 @@
-Kokku 17
+Kokku 18
 
 Tehtud võtted:
 * 2.1. Rakenduse ülesseadmine testkeskkonda (5p) 
