@@ -1,9 +1,10 @@
-Kokku 24
+Kokku 25.4
 
 Tehtud võtted:
 * 2.1. Rakenduse ülesseadmine testkeskkonda (5p) 
 * 3.1. Andmete salvestamine andmebaasi (1.4p)
 * 3.2. Andmebaasi andmete esitamine (sh. JOIN lause) (1.4p)
+* 3.6. Interaktiivne ehk rakendusesisene abiinfo (1.4p)
 * 4.8. Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) (4.2p)
 
 Jooksvalt kontrollitavad:
