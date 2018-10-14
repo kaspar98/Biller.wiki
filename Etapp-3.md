@@ -21,4 +21,4 @@
 * Kujundus, sisu ja loogika on eraldatud (2p)
 * 
 * 
-* 
+* Heade praktikate järgimine (3p)
