@@ -15,7 +15,7 @@
 * 4.9 Otsingumootoritele optimeerimine - /views/layouts/main.handlebars
 * 5.2. Külastajate statistika kogumine - Kogutakse järgmist infot: landing page, landing time ja date, browser, OS; tabis /Statistics kuvatakse popimat brauserit ja OSi, tabelina landing page'ide jaotust, diagrammina külastamiste kellaegade jaotust - /routes/statistics.js ja /public/scripts/statistics.js ja /views/statistics.handlebars
 
-Jooksvad:
+# Jooksvad:
 * 
 * 
 * 
