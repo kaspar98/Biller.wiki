@@ -1,6 +1,6 @@
 
 Võtted:
-* <VÕTTE NIMI> - <KUST LEITAV VEEBILEHEL> - <KUST LEITAV KOODIS>
+<VÕTTE NIMI> - <KUST LEITAV VEEBILEHEL> - <KUST LEITAV KOODIS>
 * 3.3 Agregeeritud andmete esitamine () - /profiil tabis ütleb palju kokku sõpru on - /db/mysql.js
 * 3.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - http://localhost:5000/test - /public/scripts/test.js
 * 3.7 AJAX viited (bookmarks) - /profiil tabis "Leia kõik minu sõbrad" nupu AJAX töötab bookmarkidega - /public/scripts/profiil.js
