@@ -8,6 +8,11 @@ Võtted:
 * 3.10 CDN failide test - /Statistics tabis proovib graafiku tegemiseks saada skripti lehelt https://canvasjs.com/assets/script/canvasjs.min.js, kui ei tööta, siis lehelt https://cdnjs.cloudflare.com/ajax/libs/canvasjs/1.7.0/canvasjs.js - /public/scripts/statistics.js
 * 3.11 Automaatteavitus - peale regamist saad sisestatud emailile meili - /routes/signup.js
 * 3.12 Faililaadimisevorm - /profiil tabis saad laadida ja eemaldada profiilipilti - /routes/profiil.js
+* 4.3 Autentimine (Google Account) - /config/passport.js ja /routes/login.js
+* 4.4 AJAX kasutamine - /profiil tabis "Leia kõik minu sõbrad" nupp teeb AJAX requesti - /public/scripts/profiil.js ja /routes/profiil.js
+* 4.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust - Oled avalehel -> eemaldad netiühenduse -> lood sündmuse -> taastad netiühenduse -> värskendad -> sündmus on olemas sinu sündmuste all ja andmebaasis - /public/scripts/index.js ja /routes/index.js
+* 4.9 Otsingumootoritele optimeerimine - /views/layouts/main.handlebars
+* 5.2. Külastajate statistika kogumine - Kogutakse järgmist infot: landing page, landing time ja date, browser, OS; tabis /Statistics kuvatakse popimat brauserit ja OSi, tabelina landing page'ide jaotust, diagrammina külastamiste kellaegade jaotust - /routes/statistics.js ja /public/scripts/statistics.js ja /views/statistics.handlebars
 
 Jooksvad:
 * 
