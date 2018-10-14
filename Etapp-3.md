@@ -17,8 +17,8 @@
 
 # Jooksvad:
 * 
-* 
-* 
+* CSS kehtivus (2p)
+* Kujundus, sisu ja loogika on eraldatud (2p)
 * 
 * 
 * 
