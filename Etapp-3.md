@@ -19,6 +19,6 @@
 * 
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
-* 
-* 
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
