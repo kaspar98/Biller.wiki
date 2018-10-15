@@ -1,4 +1,4 @@
-Kokku 49
+Kokku 49p
 
 # Võtted:
 * VÕTTE NIMI - KUST LEITAV VEEBILEHEL - KUST LEITAV KOODIS
