@@ -1,5 +1,14 @@
 Kokku 49p
 
+# Jooksvad:
+* HTML kehtivus (Validaatoris error: Attribute alt not allowed on element a at this point. Otsingumootoritele optimeerimise punkt 4. olid need alt atribuudid nõutud)(2p)
+* CSS kehtivus (2p)
+* Kujundus, sisu ja loogika on eraldatud (2p)
+* WCAG AAA (2p)
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
+* Heade praktikate järgimine (3p)
+
 # Võtted:
 * VÕTTE NIMI - KUST LEITAV VEEBILEHEL - KUST LEITAV KOODIS
 * **3.3 Agregeeritud andmete esitamine (1.2p)** - /profiil tabis ütleb palju kokku sõpru on - /db/mysql.js
@@ -15,12 +24,3 @@ Kokku 49p
 * **4.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3.6p)** - Oled avalehel -> eemaldad netiühenduse -> lood sündmuse -> taastad netiühenduse -> värskendad -> sündmus on olemas sinu sündmuste all ja andmebaasis - /public/scripts/index.js ja /routes/index.js
 * **4.9 Otsingumootoritele optimeerimine (3.6p)** - /views/layouts/main.handlebars
 * **5.2. Külastajate statistika kogumine (7.2p)** - Kogutakse järgmist infot: landing page, landing time ja date, browser, OS; tabis /Statistics kuvatakse popimat brauserit ja OSi, tabelina landing page'ide jaotust, diagrammina külastamiste kellaegade jaotust - /routes/statistics.js ja /public/scripts/statistics.js ja /views/statistics.handlebars
-
-# Jooksvad:
-* HTML kehtivus (Validaatoris error: Attribute alt not allowed on element a at this point. Otsingumootoritele optimeerimise punkt 4. olid need alt atribuudid nõutud)(2p)
-* CSS kehtivus (2p)
-* Kujundus, sisu ja loogika on eraldatud (2p)
-* WCAG AAA (2p)
-* Veebilehitsejate tugi (1p)
-* Aknasuuruste tugi (1p)
-* Heade praktikate järgimine (3p)
