@@ -16,10 +16,10 @@
 * **5.2. Külastajate statistika kogumine (7.2p)** - Kogutakse järgmist infot: landing page, landing time ja date, browser, OS; tabis /Statistics kuvatakse popimat brauserit ja OSi, tabelina landing page'ide jaotust, diagrammina külastamiste kellaegade jaotust - /routes/statistics.js ja /public/scripts/statistics.js ja /views/statistics.handlebars
 
 # Jooksvad:
-* 
+* HTML kehtivus (Validaatoris error: Attribute alt not allowed on element a at this point. Otsingumootoritele optimeerimise punkt 4. olid need alt atribuudid nõutud)(2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (2p)
-* 
+* WCAG AAA (2p)
 * Veebilehitsejate tugi (1p)
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
