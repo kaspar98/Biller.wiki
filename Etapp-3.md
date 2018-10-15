@@ -13,6 +13,7 @@ Kokku 49p
 * VÕTTE NIMI - KUST LEITAV VEEBILEHEL - KUST LEITAV KOODIS
 * **3.3 Agregeeritud andmete esitamine (1.2p)** - /profiil tabis ütleb palju kokku sõpru on - /db/mysql.js
 * **3.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1.2p)** - http://localhost:5000/test - /public/scripts/test.js
+* **3.5. Leheosade hilisem laadimine (1.2p)** - /profiil tabis, kui on profiilipilt üles laetud, siis laeb seda pärast muude asjade laadimist - /public/scripts/profiil.js
 * **3.7 AJAX viited (bookmarks) (1.2p)** - /profiil tabis "Leia kõik minu sõbrad" nupu AJAX töötab bookmarkidega - /public/scripts/profiil.js
 * **3.8 XML-põhiste keelte kooskasutus (1.2p)** - navbaril logo, /bilanss tabis valem - /views/partials/_navbar.handlebars ja /views/bilanss.handlebars
 * **3.9 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (1.2p)** - töötab iga lehega - /helpers/auth.js
