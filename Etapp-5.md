@@ -1,6 +1,8 @@
 19p
 # Tehtud võtted:
 6.2. Automaattestid (6p)
+Proovimiseks käsureal: node node_modules/mocha/bin/mocha test --reporter node_modules/mochawesome/dist/mochawesome --reporter-options autoOpen=true
+
 
 # Jooksvad:
 * HTML kehtivus (Validaatoris error: Attribute alt not allowed on element a at this point. Otsingumootoritele optimeerimise punkt 4. olid need alt atribuudid nõutud)(2p)
