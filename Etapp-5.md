@@ -1,7 +1,11 @@
 19p
 # Tehtud võtted:
 6.2. Automaattestid (6p)
-Proovimiseks käsureal: node node_modules/mocha/bin/mocha test --reporter node_modules/mochawesome/dist/mochawesome --reporter-options autoOpen=true
+
+Proovimiseks käsureal:
+```
+node node_modules/mocha/bin/mocha test --reporter node_modules/mochawesome/dist/mochawesome --reporter-options autoOpen=true
+```
 
 
 # Jooksvad:
