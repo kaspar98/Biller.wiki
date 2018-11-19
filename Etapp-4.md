@@ -1,6 +1,6 @@
 19p
 # Tehtud võtted:
-5.3. SSL kasutamine (6p)
+6.2. Automaattestid (6p)
 
 # Jooksvad:
 * HTML kehtivus (Validaatoris error: Attribute alt not allowed on element a at this point. Otsingumootoritele optimeerimise punkt 4. olid need alt atribuudid nõutud)(2p)
