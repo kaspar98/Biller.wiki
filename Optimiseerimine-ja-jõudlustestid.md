@@ -7,4 +7,4 @@
 
 # Optimisatsioonid:
 * Üleslaetud pildid salvestatakse suurusega 200x200 px.
-![Üleval optimiseeritud pilt, all ilma optimisatsioonita.](https://imgur.com/a/oLTuJsj)
+![Üleval optimiseeritud pilt, all ilma optimisatsioonita.](https://i.imgur.com/4ZVAgxD.png)
