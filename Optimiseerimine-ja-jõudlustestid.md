@@ -24,7 +24,7 @@ Tegime ära, aga Pingdom ei arva nii.
 
 ## Tegemata jäetud optimisatsioonid:
 ### Use a Content Delivery Network (CDN)
-Tegelikult tuleb juba osa content CDN-st, aga 
+Tegelikult tuleb juba osa content CDN-st.
 ### Eliminate render-blocking resources
 Nõudis css-i ja js-i inline kirjutamist seega seda ei teinud.
 
