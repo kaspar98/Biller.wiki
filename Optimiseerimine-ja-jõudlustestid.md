@@ -35,5 +35,6 @@ Skoor +1, loadtime -268ms, page size -9KB
 ![](https://i.imgur.com/taSKyX4.png)
 ## PageSpeed
 Skoor +1
+First Contentful Paint +0.1s
 ![](https://i.imgur.com/ADfE10l.png)
 ![](https://i.imgur.com/UM2Bk0E.png)
