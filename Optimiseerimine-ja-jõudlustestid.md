@@ -15,8 +15,21 @@
 ![](https://i.imgur.com/1bG8Jaa.png)
 
 # Optimisatsioonid:
+## Soovitatud optimisatsioonid:
+* Use a Content Delivery Network (CDN)
+* Compress components with gzip
+* Add Expires headers
+* Eliminate render-blocking resources
+
+## Tehtud optimisastsioonid:
+* Compression
+* Expires headers
 * Üleslaetud pildid salvestatakse suurusega 200x200 px.
 ![Üleval optimiseeritud pilt, all ilma optimisatsioonita.](https://i.imgur.com/4ZVAgxD.png)
+
+## Tegemata jäetud optimisatsioonid:
+* Use a Content Delivery Network (CDN)
+* Eliminate render-blocking resources
 
 # Pärast optimeerimist:
 ## Pingdom
