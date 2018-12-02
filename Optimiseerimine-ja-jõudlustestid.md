@@ -30,7 +30,9 @@ Nõudis css-i ja js-i inline kirjutamist seega seda ei teinud.
 
 # Pärast optimeerimist:
 ## Pingdom
+Skoor +1, loadtime -268ms, page size -9KB
 ![](https://i.imgur.com/taSKyX4.png)
 ## PageSpeed
+Skoor jäi samaks
 ![](https://i.imgur.com/JYd6hNh.png)
 ![](https://i.imgur.com/UM2Bk0E.png)
