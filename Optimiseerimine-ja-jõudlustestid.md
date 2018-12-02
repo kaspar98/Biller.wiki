@@ -1,10 +1,3 @@
-# Eesmärgid:
-* Kiirem lehe laadimisaeg
-* Kiirem lehe kuvamisaeg
-* Edastavate andmemahtude (bandwidth) vähendamine
-* **Salvestatavte andmemahtude (storage) vähendamine**
-* Serveri koormuse vähendamine
-
 # Enne optimiseerimist:
 ## Pingdom
 ![](https://i.imgur.com/sW8WXj2.png)
@@ -23,9 +16,9 @@
 
 ## Tehtud optimisastsioonid:
 ### Compression
-tegime ära, aga Pingdom leiab, et saab veel paremini.
+Tegime ära, aga Pingdom leiab, et saab veel paremini.
 ### Expires headers
-tegime ära, aga Pingdom ei arva nii.
+Tegime ära, aga Pingdom ei arva nii.
 ### Üleslaetud pildid salvestatakse suurusega 200x200 px.
 ![Üleval optimiseeritud pilt, all ilma optimisatsioonita.](https://i.imgur.com/4ZVAgxD.png)
 
