@@ -11,5 +11,5 @@
 
 # Enne optimiseerimist:
 ## Pingdom
-(https://i.imgur.com/sW8WXj2.png)
+![](https://i.imgur.com/sW8WXj2.png)
 ## PageSpeed
