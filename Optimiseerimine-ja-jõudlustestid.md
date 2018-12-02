@@ -19,6 +19,7 @@
 Tegime ära, aga Pingdom leiab, et saab veel paremini.
 ### Expires headers
 Tegime ära, aga Pingdom ei arva nii.
+[](https://i.imgur.com/DfjDqtZ.png)
 ### Üleslaetud pildid salvestatakse suurusega 200x200 px.
 ![Üleval optimiseeritud pilt, all ilma optimisatsioonita.](https://i.imgur.com/4ZVAgxD.png)
 
