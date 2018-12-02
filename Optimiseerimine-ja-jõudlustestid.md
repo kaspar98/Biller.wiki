@@ -22,14 +22,17 @@
 * Eliminate render-blocking resources
 
 ## Tehtud optimisastsioonid:
-* Compression
-* Expires headers
-* Üleslaetud pildid salvestatakse suurusega 200x200 px.
+### Compression
+tegime ära, aga Pingdom leiab, et saab veel paremini.
+### Expires headers
+tegime ära, aga Pingdom ei arva nii.
+### Üleslaetud pildid salvestatakse suurusega 200x200 px.
 ![Üleval optimiseeritud pilt, all ilma optimisatsioonita.](https://i.imgur.com/4ZVAgxD.png)
 
 ## Tegemata jäetud optimisatsioonid:
-* Use a Content Delivery Network (CDN)
-* Eliminate render-blocking resources
+### Use a Content Delivery Network (CDN)
+
+### Eliminate render-blocking resources
 
 # Pärast optimeerimist:
 ## Pingdom
